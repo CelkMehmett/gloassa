@@ -1,0 +1,30 @@
+# Flutter/Dart related
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-plugins-deps
+android/.gradle/
+**/GeneratedPluginRegistrant.*
+# IntelliJ / VS Code
+.idea/
+.vscode/
+# Obfuscation/key files
+**/key.properties
+# macOS
+.DS_Store
+# iOS
+ios/Flutter/.last_build_id
+# Firebase
+google-services.json
+# Firebase config for iOS (Xcode)
+Runner/GoogleService-Info.plist
+# Misc
+*.iml
+*.ipr
+*.iws
+*.log
+# Lockfiles (not required)
+# pubspec.lock
